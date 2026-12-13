@@ -5,10 +5,6 @@
 To develop a Django Application to store and retrieve data from a E-Commerce Website Database for Amazon or Flipkart using Object Relational Mapping(ORM).
 
 
-## ENTITY RELATIONSHIP DIAGRAM
-
-
-
 ## DESIGN STEPS
 
 ### STEP 1:
@@ -51,7 +47,9 @@ class FoodItem(models.Model):
 
 ## OUTPUT
 
-![alt text](<Screenshot 2026-12-13 003649.png>)
+## OUTPUT
+
+![Django Admin Output](screenshots/admin-output.png)
 
 
 ## RESULT
